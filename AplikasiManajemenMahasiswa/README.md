@@ -8,7 +8,7 @@ Aplikasi desktop berbasis Java GUI (Java Swing) untuk mengelola data mahasiswa (
 - **Kelas:** [C]
 
 ## Penjelasan Singkat Program
-Program ini dibuat untuk memenuhi tugas praktikum mata kuliah PBO (Pemrograman Berorientasi) Objek dengan menerapkan konsep dasar OOP (pemisahan class model, pengelola data, antarmuka GUI, dan entry point), `ArrayList`, `JTable`, validasi input, *exception handling* (`try-catch`), manipulasi string (`.trim()`), serta penyimpanan file CSV tanpa menggunakan database maupun library eksternal.
+Program ini dibuat untuk memenuhi tugas praktikum mata kuliah PBO (Pemrograman Berorientasi Objek) dengan menerapkan konsep dasar OOP (pemisahan class model, pengelola data, antarmuka GUI, dan entry point), `ArrayList`, `JTable`, validasi input, *exception handling* (`try-catch`), manipulasi string (`.trim()`), serta penyimpanan file CSV tanpa menggunakan database maupun library eksternal.
 
 ## Daftar Fitur
 - **Create (Tambah):** Menambahkan data mahasiswa baru (NIM, Nama, Jurusan) ke dalam daftar dan langsung menampilkannya di tabel.
