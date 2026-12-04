@@ -2,7 +2,6 @@
 
 Aplikasi desktop berbasis Java GUI (Java Swing) untuk mengelola data mahasiswa (NIM, Nama, dan Jurusan) dengan penyimpanan sementara menggunakan `ArrayList` dan ekspor data ke file CSV.
 
-## Identitas Mahasiswa
 - **Nama:** [Damas Arya Wicaksana]
 - **NIM:** [L0125128]
 - **Kelas:** [C]
